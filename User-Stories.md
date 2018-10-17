@@ -22,9 +22,9 @@
 * [ ] #22: Changing task status in search view
 * [ ] #23: Choosing found task in search view
 * [ ] #24: Editing task in task component
-* [ ] #25: Opening task tree view
-* [ ] #26: Creating task
-* [ ] #27: Deleting task
+* [ ] #25: Deleting task
+* [ ] #26: Opening task tree view
+* [ ] #27: Creating task
 * [ ] #28: Changing task status in task tree view
 * [ ] #29: Choosing task in task tree view
 * [ ] #30: Changing filtering option (task status) in task tree view
